@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: gerenciamentoDeCurso
+  datasource:
+    url: jdbc:mysql://localhost:3306/curso?createDatabaseIfNotExist=true
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format-sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
